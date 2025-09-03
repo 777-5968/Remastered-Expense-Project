@@ -77,9 +77,7 @@ fun RegisterScreen(
                 Text("Register")
             }
 
-            TextButton(
-
-                onClick = onLoginClick) {
+            TextButton(onClick = onLoginClick) {
                 Text("Already have an account? Login")
             }
         }
@@ -92,5 +90,6 @@ fun RegisterScreenPreview() {
         onLoginClick = {},
         onRegisterClick = {name,email,password->},
         navController = rememberNavController())
+
 }
 

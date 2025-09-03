@@ -20,7 +20,7 @@ fun  AppNavHost(
     modifier: Modifier=Modifier,
     navController: NavHostController = rememberNavController(),
 
-    startDestination:String=ROUTE_BUDGET
+    startDestination:String=ROUTE_REGISTER
 ){
     NavHost(
         navController = navController,
@@ -66,8 +66,8 @@ fun  AppNavHost(
                 budgetLimit =5000.0 ,
                 currentSpent=3000.0,
                 onSetBudget = {},
-                totalBudget =10000.0
-            )
+                totalBudget =10000.0,
+                navController=navController)
         }
         composable(ROUTE_EXPENSES){
             AddExpenseScreen(
